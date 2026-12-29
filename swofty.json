@@ -1,0 +1,17 @@
+{
+  "id": "crew8006.26-driver-hud",
+  "name": "'26 Driver HUD",
+  "version": "1.0.0",
+  "author": "Moatiey",
+  "description": "Updates the F1 Manager 2024 driver HUD to a modern 2026 style\n-please send me any bugs, I will not be surprised if you come across them :)",
+  "icon": "icon.png",
+  "license": "MIT",
+  "kind": [
+    "ui"
+  ],
+  "compat": {
+    "game": "f1_manager_24",
+    "std": "^1"
+  },
+  "entry": "swofty/addons/user.26-driver-hud/main.js"
+}
